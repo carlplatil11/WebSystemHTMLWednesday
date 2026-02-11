@@ -1,0 +1,61 @@
+/* header */
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #333333;
+}
+
+
+/* Nav bar nako */
+
+ul li {
+  float: left;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 26px;
+  text-decoration: none;
+}
+
+ul li a:hover {
+  background-color: #111111;
+}
+
+
+/* IMAGE */
+
+
+img {
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 5px;
+  width: 500px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+img {
+  display: block;
+  margin: left;
+  width: 20%;
+}
+
+
+/* Fooetr */
+footer {
+    
+      display: block;
+  text-align: center;
+  padding: 8px;
+  border: 1px solid #ddd;
+
+  
+}
