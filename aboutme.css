@@ -1,0 +1,46 @@
+/* header */
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #333333;
+}
+
+
+/* Nav bar nako */
+
+ul li {
+  float: left;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 26px;
+  text-decoration: none;
+}
+
+
+
+footer {
+    
+      display: block;
+  text-align: center;
+  padding: 8px;
+  border: 1px solid #ddd;
+
+  
+}
+
+
+/* image profile */
+
+.profile {
+    img {
+  border-radius: 8px;
+  width: 150px;
+
+}
+}
